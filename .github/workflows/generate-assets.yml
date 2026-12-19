@@ -1,0 +1,43 @@
+# Regenera os visuais do README do perfil (tema Overframe).
+# Roda em pushes que tocam o script ou o README, toda segunda-feira
+# e manualmente (workflow_dispatch). Se os SVGs mudarem, o proprio
+# workflow commita o resultado. Os SVGs tambem podem ser gerados
+# localmente com: python scripts/generate_assets.py
+name: Gerar visuais do perfil
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_assets.py"
+      - "README.md"
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gerar SVGs
+        run: python scripts/generate_assets.py
+      - name: Commitar visuais atualizados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/generated
+          if git diff --cached --quiet; then
+            echo "Nenhuma mudanca nos visuais."
+          else
+            git commit -m "Regenera visuais do perfil (tema Overframe)"
+            git push
+          fi
