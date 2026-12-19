@@ -49,25 +49,25 @@
     <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E5E7EB">silva-cilios</text>
   </g>
   <g>
-    <animateMotion dur="56s" repeatCount="indefinite" rotate="0" begin="0s"><mpath href="#orb-middle" /></animateMotion>
+    <animateMotion dur="56s" repeatCount="indefinite" rotate="0" begin="-14s"><mpath href="#orb-middle" /></animateMotion>
     <rect x="-54" y="-15" width="108" height="30" rx="15" fill="#0A0A0A" stroke="#FF0000" stroke-opacity="0.8" />
     <circle cx="-38" cy="0" r="4" fill="#FF0000" />
     <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">Ducklab</text>
   </g>
   <g>
-    <animateMotion dur="56s" repeatCount="indefinite" rotate="0" begin="-28s"><mpath href="#orb-middle" /></animateMotion>
+    <animateMotion dur="56s" repeatCount="indefinite" rotate="0" begin="-42s"><mpath href="#orb-middle" /></animateMotion>
     <rect x="-75" y="-15" width="150" height="30" rx="15" fill="#0A0A0A" stroke="#C0C0C0" stroke-opacity="0.7" />
     <circle cx="-59" cy="0" r="4" fill="#FF0000" />
     <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E5E7EB">portofitsertao</text>
   </g>
   <g>
-    <animateMotion dur="40s" repeatCount="indefinite" rotate="0" begin="0s"><mpath href="#orb-inner" /></animateMotion>
+    <animateMotion dur="40s" repeatCount="indefinite" rotate="0" begin="-10s"><mpath href="#orb-inner" /></animateMotion>
     <rect x="-74" y="-15" width="148" height="30" rx="15" fill="#0A0A0A" stroke="#FF0000" stroke-opacity="0.8" />
     <circle cx="-58" cy="0" r="4" fill="#FF0000" />
     <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">ConverteAqui</text>
   </g>
   <g>
-    <animateMotion dur="40s" repeatCount="indefinite" rotate="0" begin="-20s"><mpath href="#orb-inner" /></animateMotion>
+    <animateMotion dur="40s" repeatCount="indefinite" rotate="0" begin="-30s"><mpath href="#orb-inner" /></animateMotion>
     <rect x="-59" y="-15" width="118" height="30" rx="15" fill="#0A0A0A" stroke="#C0C0C0" stroke-opacity="0.7" />
     <circle cx="-43" cy="0" r="4" fill="#FF0000" />
     <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E5E7EB">fila--med</text>
