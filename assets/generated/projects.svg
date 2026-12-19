@@ -24,7 +24,7 @@
   <line x1="72" y1="318" x2="1128" y2="318" stroke="#1F1F1F" stroke-width="2"/>
   <text x="72" y="358" font-size="24" font-weight="bold" fill="#FF0000">05</text>
   <text x="128" y="358" font-size="26" font-weight="bold" fill="#FFFFFF">portofitsertao</text>
-  <text x="347" y="358" font-size="20" fill="#A1A1AA">— SaaS para academia, com PIX e IA.</text>
+  <text x="362" y="358" font-size="20" fill="#A1A1AA">— SaaS para academia, com PIX e IA.</text>
   <text x="1128" y="358" font-size="18" text-anchor="end" fill="#FFFFFF">portofitsertao.vercel.app</text>
   <line x1="72" y1="380" x2="1128" y2="380" stroke="#1F1F1F" stroke-width="2"/>
   <text x="72" y="420" font-size="24" font-weight="bold" fill="#FF0000">06</text>
