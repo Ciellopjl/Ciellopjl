@@ -177,15 +177,17 @@ def stats_svg():
 
 
 def stack_svg():
+    # Altura 300: título + 3 fileiras de pílulas (passo 60, pílula de 40px)
+    # com 44px de margem abaixo da última fileira (Tailwind CSS).
     stack = [
         ("Next.js", "React", "TypeScript"),
         ("Node.js", "PostgreSQL", "Prisma"),
         ("Tailwind CSS", "", ""),
     ]
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-label="Stack principal">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="Stack principal">',
         "  <title>Stack principal</title>",
-        '  <rect width="760" height="220" rx="12" fill="#0A0A0A" stroke="#1F1F1F" stroke-width="1" />',
+        '  <rect width="760" height="300" rx="12" fill="#0A0A0A" stroke="#1F1F1F" stroke-width="1" />',
         '  <text x="36" y="48" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">Stack principal</text>',
     ]
     y = 96
@@ -199,12 +201,14 @@ def stack_svg():
                     f'<text x="{x + 18}" y="{y + 26}" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">{escape(item)}</text></g>'
                 )
                 x += width + 16
-        y += 56
+        y += 60
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
 
 
 def projects_svg():
+    # Altura 480: título + 7 projetos, um por linha (passo 56: nome e
+    # descrição com folga), com 38px de margem abaixo do último projeto.
     repos = [
         ("ciello-dev", "Site institucional da Overframe", "Next.js"),
         ("plataforma-enem", "Plataforma de preparação para o ENEM", "Next.js"),
@@ -215,9 +219,9 @@ def projects_svg():
         ("fila--med", "Sistema de gestão de filas para clínicas", "Node.js"),
     ]
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-label="Projetos em destaque">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-label="Projetos em destaque">',
         "  <title>Projetos em destaque</title>",
-        '  <rect width="760" height="320" rx="12" fill="#0A0A0A" stroke="#1F1F1F" stroke-width="1" />',
+        '  <rect width="760" height="480" rx="12" fill="#0A0A0A" stroke="#1F1F1F" stroke-width="1" />',
         '  <text x="36" y="48" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">Projetos em destaque</text>',
     ]
     y = 84
@@ -226,7 +230,7 @@ def projects_svg():
             f'  <text x="36" y="{y}" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">{escape(name)}</text>'
             f'<text x="36" y="{y + 22}" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A1A1AA">{escape(description)} — {escape(tech)}</text>'
         )
-        y += 40
+        y += 56
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
 
