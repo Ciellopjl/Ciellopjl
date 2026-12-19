@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="180" fill="#0A0A0A"/>
+  <rect x="1.5" y="1.5" width="1197" height="177" fill="none" stroke="#2E2E2E" stroke-width="3"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#FF0000"/>
+  <line x1="300" y1="36" x2="300" y2="144" stroke="#2E2E2E" stroke-width="2"/>
+  <line x1="600" y1="36" x2="600" y2="144" stroke="#2E2E2E" stroke-width="2"/>
+  <line x1="900" y1="36" x2="900" y2="144" stroke="#2E2E2E" stroke-width="2"/>
+  <text x="150" y="92" font-size="56" font-weight="bold" text-anchor="middle" fill="#FF0000">18</text>
+  <text x="150" y="132" font-size="20" text-anchor="middle" fill="#FFFFFF">Repositórios</text>
+  <text x="450" y="92" font-size="56" font-weight="bold" text-anchor="middle" fill="#FF0000">17</text>
+  <text x="450" y="132" font-size="20" text-anchor="middle" fill="#FFFFFF">Projetos</text>
+  <text x="750" y="92" font-size="56" font-weight="bold" text-anchor="middle" fill="#FF0000">07</text>
+  <text x="750" y="132" font-size="20" text-anchor="middle" fill="#FFFFFF">Em destaque</text>
+  <text x="1050" y="92" font-size="56" font-weight="bold" text-anchor="middle" fill="#FF0000">708</text>
+  <text x="1050" y="132" font-size="20" text-anchor="middle" fill="#FFFFFF">Contribuições no último ano</text>
+</svg>
