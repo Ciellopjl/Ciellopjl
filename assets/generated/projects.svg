@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="560" fill="#000000"/>
+  <rect x="1.5" y="1.5" width="1197" height="557" fill="none" stroke="#2E2E2E" stroke-width="3"/>
+  <text x="72" y="64" font-size="28" font-weight="bold" letter-spacing="6" fill="#FF0000">PROJETOS EM DESTAQUE</text>
+  <text x="72" y="110" font-size="24" font-weight="bold" fill="#FF0000">01</text>
+  <text x="128" y="110" font-size="26" font-weight="bold" fill="#FFFFFF">ciello-dev</text>
+  <text x="302" y="110" font-size="20" fill="#A1A1AA">— Portfólio pessoal, com painel de administração.</text>
+  <text x="1128" y="110" font-size="18" text-anchor="end" fill="#FFFFFF">ciello-dev.vercel.app</text>
+  <line x1="72" y1="132" x2="1128" y2="132" stroke="#1F1F1F" stroke-width="2"/>
+  <text x="72" y="172" font-size="24" font-weight="bold" fill="#FF0000">02</text>
+  <text x="128" y="172" font-size="26" font-weight="bold" fill="#FFFFFF">plataforma-enem</text>
+  <text x="377" y="172" font-size="20" fill="#A1A1AA">— Preparação para o ENEM, com Tutor IA.</text>
+  <text x="1128" y="172" font-size="18" text-anchor="end" fill="#FFFFFF">plataforma-enem-lyart.vercel.app</text>
+  <line x1="72" y1="194" x2="1128" y2="194" stroke="#1F1F1F" stroke-width="2"/>
+  <text x="72" y="234" font-size="24" font-weight="bold" fill="#FF0000">03</text>
+  <text x="128" y="234" font-size="26" font-weight="bold" fill="#FFFFFF">silva-cilios</text>
+  <text x="332" y="234" font-size="20" fill="#A1A1AA">— Estúdio de cílios, com agendamento.</text>
+  <text x="1128" y="234" font-size="18" text-anchor="end" fill="#FFFFFF">www.silvacilios.com.br</text>
+  <line x1="72" y1="256" x2="1128" y2="256" stroke="#1F1F1F" stroke-width="2"/>
+  <text x="72" y="296" font-size="24" font-weight="bold" fill="#FF0000">04</text>
+  <text x="128" y="296" font-size="26" font-weight="bold" fill="#FFFFFF">Ducklab</text>
+  <text x="257" y="296" font-size="20" fill="#A1A1AA">— Ducklab Studio, SaaS com IA.</text>
+  <text x="1128" y="296" font-size="18" text-anchor="end" fill="#FFFFFF">ducklab-bice.vercel.app</text>
+  <line x1="72" y1="318" x2="1128" y2="318" stroke="#1F1F1F" stroke-width="2"/>
+  <text x="72" y="358" font-size="24" font-weight="bold" fill="#FF0000">05</text>
+  <text x="128" y="358" font-size="26" font-weight="bold" fill="#FFFFFF">portofitsertao</text>
+  <text x="347" y="358" font-size="20" fill="#A1A1AA">— SaaS para academia, com PIX e IA.</text>
+  <text x="1128" y="358" font-size="18" text-anchor="end" fill="#FFFFFF">portofitsertao.vercel.app</text>
+  <line x1="72" y1="380" x2="1128" y2="380" stroke="#1F1F1F" stroke-width="2"/>
+  <text x="72" y="420" font-size="24" font-weight="bold" fill="#FF0000">06</text>
+  <text x="128" y="420" font-size="26" font-weight="bold" fill="#FFFFFF">ConverteAqui</text>
+  <text x="332" y="420" font-size="20" fill="#A1A1AA">— Conversor de vídeo para MP3.</text>
+  <text x="1128" y="420" font-size="18" text-anchor="end" fill="#FFFFFF">converteaqui.vercel.app</text>
+  <line x1="72" y1="442" x2="1128" y2="442" stroke="#1F1F1F" stroke-width="2"/>
+  <text x="72" y="482" font-size="24" font-weight="bold" fill="#FF0000">07</text>
+  <text x="128" y="482" font-size="26" font-weight="bold" fill="#FFFFFF">fila--med</text>
+  <text x="287" y="482" font-size="20" fill="#A1A1AA">— Gestão de filas para clínicas.</text>
+  <text x="1128" y="482" font-size="18" text-anchor="end" fill="#FFFFFF">fila-med.vercel.app</text>
+</svg>
