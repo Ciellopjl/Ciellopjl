@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-label="Stack principal">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="Stack principal">
   <title>Stack principal</title>
-  <rect width="760" height="220" rx="12" fill="#0A0A0A" stroke="#1F1F1F" stroke-width="1" />
+  <rect width="760" height="300" rx="12" fill="#0A0A0A" stroke="#1F1F1F" stroke-width="1" />
   <text x="36" y="48" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">Stack principal</text>
   <g><rect x="36" y="96" width="106" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="54" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Next.js</text></g>
   <g><rect x="158" y="96" width="86" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="176" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">React</text></g>
   <g><rect x="260" y="96" width="136" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="278" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">TypeScript</text></g>
-  <g><rect x="36" y="152" width="106" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="54" y="178" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Node.js</text></g>
-  <g><rect x="158" y="152" width="136" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="176" y="178" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">PostgreSQL</text></g>
-  <g><rect x="310" y="152" width="96" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="328" y="178" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Prisma</text></g>
-  <g><rect x="36" y="208" width="156" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="54" y="234" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Tailwind CSS</text></g>
+  <g><rect x="36" y="156" width="106" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="54" y="182" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Node.js</text></g>
+  <g><rect x="158" y="156" width="136" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="176" y="182" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">PostgreSQL</text></g>
+  <g><rect x="310" y="156" width="96" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="328" y="182" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Prisma</text></g>
+  <g><rect x="36" y="216" width="156" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="54" y="242" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Tailwind CSS</text></g>
 </svg>
