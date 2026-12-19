@@ -1,18 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="OVERFRAME — CIELLO VICTOR — Desenvolvedor Full Stack">
+  <title>OVERFRAME — CIELLO VICTOR — Desenvolvedor Full Stack</title>
   <defs>
-    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#E5E7EB"/>
-      <stop offset="0.5" stop-color="#C0C0C0"/>
-      <stop offset="1" stop-color="#9CA3AF"/>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0A0A0A" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+    <linearGradient id="silver" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#C0C0C0" />
+      <stop offset="100%" stop-color="#8A8A8A" />
     </linearGradient>
   </defs>
-  <rect width="1200" height="320" fill="#000000"/>
-  <rect x="1.5" y="1.5" width="1197" height="317" fill="none" stroke="#2E2E2E" stroke-width="3"/>
-  <rect x="72" y="64" width="8" height="120" fill="#FF0000"/>
-  <text x="104" y="92" font-size="20" font-weight="bold" letter-spacing="6" fill="#FF0000">OVERFRAME — DESENVOLVEDOR FULL STACK</text>
-  <text x="102" y="168" font-size="76" font-weight="bold" letter-spacing="2" fill="url(#silver)">CIELLO VICTOR</text>
-  <text x="104" y="216" font-size="24" fill="#FFFFFF">Desenvolvedor Full Stack — projetos reais, do front ao back,</text>
-  <text x="104" y="248" font-size="24" fill="#FFFFFF">feitos para funcionar e escalar.</text>
-  <text x="104" y="288" font-size="18" fill="#A1A1AA">Next.js • React • TypeScript • Node.js • PostgreSQL • Prisma • Tailwind CSS</text>
-  <rect x="72" y="304" width="120" height="6" fill="#FF0000"/>
+  <rect width="1200" height="400" fill="#000000" />
+  <rect width="1200" height="400" fill="url(#bgGlow)" />
+  <rect x="1" y="1" width="1198" height="398" fill="none" stroke="#2E2E2E" stroke-width="2" />
+  <text x="72" y="116" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" letter-spacing="8" fill="#FF0000">OVERFRAME — DESENVOLVEDOR FULL STACK</text>
+  <text x="72" y="214" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="bold" fill="url(#silver)">CIELLO VICTOR</text>
+  <text x="72" y="258" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#FFFFFF">Desenvolvedor Full Stack — projetos reais, do front ao back,</text>
+  <text x="72" y="290" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#FFFFFF">feitos para funcionar e escalar.</text>
+  <text x="72" y="340" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="2" fill="#C0C0C0">Next.js • React • TypeScript • Node.js • PostgreSQL • Prisma • Tailwind CSS</text>
+  <rect x="72" y="364" width="120" height="6" fill="#FF0000" />
 </svg>

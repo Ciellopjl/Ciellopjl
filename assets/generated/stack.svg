@@ -1,27 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="Arial, Helvetica, sans-serif">
-  <rect width="1200" height="300" fill="#000000"/>
-  <rect x="1.5" y="1.5" width="1197" height="297" fill="none" stroke="#2E2E2E" stroke-width="3"/>
-  <text x="72" y="64" font-size="28" font-weight="bold" letter-spacing="6" fill="#FF0000">STACK</text>
-  <rect x="72" y="110" width="180" height="64" rx="12" fill="#111111" stroke="#2E2E2E" stroke-width="2"/>
-  <circle cx="100" cy="142" r="7" fill="#FF0000"/>
-  <text x="120" y="151" font-size="24" font-weight="bold" fill="#FFFFFF">Next.js</text>
-  <rect x="276" y="110" width="160" height="64" rx="12" fill="#111111" stroke="#2E2E2E" stroke-width="2"/>
-  <circle cx="304" cy="142" r="7" fill="#FF0000"/>
-  <text x="324" y="151" font-size="24" font-weight="bold" fill="#FFFFFF">React</text>
-  <rect x="460" y="110" width="210" height="64" rx="12" fill="#111111" stroke="#2E2E2E" stroke-width="2"/>
-  <circle cx="488" cy="142" r="7" fill="#FF0000"/>
-  <text x="508" y="151" font-size="24" font-weight="bold" fill="#FFFFFF">TypeScript</text>
-  <rect x="694" y="110" width="180" height="64" rx="12" fill="#111111" stroke="#2E2E2E" stroke-width="2"/>
-  <circle cx="722" cy="142" r="7" fill="#FF0000"/>
-  <text x="742" y="151" font-size="24" font-weight="bold" fill="#FFFFFF">Node.js</text>
-  <rect x="72" y="194" width="220" height="64" rx="12" fill="#111111" stroke="#2E2E2E" stroke-width="2"/>
-  <circle cx="100" cy="226" r="7" fill="#FF0000"/>
-  <text x="120" y="235" font-size="24" font-weight="bold" fill="#FFFFFF">PostgreSQL</text>
-  <rect x="316" y="194" width="170" height="64" rx="12" fill="#111111" stroke="#2E2E2E" stroke-width="2"/>
-  <circle cx="344" cy="226" r="7" fill="#FF0000"/>
-  <text x="364" y="235" font-size="24" font-weight="bold" fill="#FFFFFF">Prisma</text>
-  <rect x="510" y="194" width="240" height="64" rx="12" fill="#111111" stroke="#2E2E2E" stroke-width="2"/>
-  <circle cx="538" cy="226" r="7" fill="#FF0000"/>
-  <text x="558" y="235" font-size="24" font-weight="bold" fill="#FFFFFF">Tailwind CSS</text>
-  <text x="72" y="280" font-size="20" fill="#A1A1AA">SaaS • E-commerce • Sistemas web</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-label="Stack principal">
+  <title>Stack principal</title>
+  <rect width="760" height="220" rx="12" fill="#0A0A0A" stroke="#1F1F1F" stroke-width="1" />
+  <text x="36" y="48" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">Stack principal</text>
+  <g><rect x="36" y="96" width="106" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="54" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Next.js</text></g>
+  <g><rect x="158" y="96" width="86" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="176" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">React</text></g>
+  <g><rect x="260" y="96" width="136" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="278" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">TypeScript</text></g>
+  <g><rect x="36" y="152" width="106" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="54" y="178" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Node.js</text></g>
+  <g><rect x="158" y="152" width="136" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="176" y="178" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">PostgreSQL</text></g>
+  <g><rect x="310" y="152" width="96" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="328" y="178" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Prisma</text></g>
+  <g><rect x="36" y="208" width="156" height="40" rx="20" fill="#111111" stroke="#2E2E2E" stroke-width="1" /><text x="54" y="234" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E5E7EB">Tailwind CSS</text></g>
 </svg>

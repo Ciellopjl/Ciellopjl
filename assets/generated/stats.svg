@@ -1,16 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" font-family="Arial, Helvetica, sans-serif">
-  <rect width="1200" height="180" fill="#0A0A0A"/>
-  <rect x="1.5" y="1.5" width="1197" height="177" fill="none" stroke="#2E2E2E" stroke-width="3"/>
-  <rect x="0" y="0" width="1200" height="6" fill="#FF0000"/>
-  <line x1="300" y1="36" x2="300" y2="144" stroke="#2E2E2E" stroke-width="2"/>
-  <line x1="600" y1="36" x2="600" y2="144" stroke="#2E2E2E" stroke-width="2"/>
-  <line x1="900" y1="36" x2="900" y2="144" stroke="#2E2E2E" stroke-width="2"/>
-  <text x="150" y="92" font-size="56" font-weight="bold" text-anchor="middle" fill="#FF0000">18</text>
-  <text x="150" y="132" font-size="20" text-anchor="middle" fill="#FFFFFF">Repositórios</text>
-  <text x="450" y="92" font-size="56" font-weight="bold" text-anchor="middle" fill="#FF0000">17</text>
-  <text x="450" y="132" font-size="20" text-anchor="middle" fill="#FFFFFF">Projetos</text>
-  <text x="750" y="92" font-size="56" font-weight="bold" text-anchor="middle" fill="#FF0000">07</text>
-  <text x="750" y="132" font-size="20" text-anchor="middle" fill="#FFFFFF">Em destaque</text>
-  <text x="1050" y="92" font-size="56" font-weight="bold" text-anchor="middle" fill="#FF0000">708</text>
-  <text x="1050" y="132" font-size="20" text-anchor="middle" fill="#FFFFFF">Contribuições no último ano</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="Estatísticas do perfil">
+  <title>Estatísticas do perfil</title>
+  <rect width="480" height="200" rx="12" fill="#0A0A0A" stroke="#1F1F1F" stroke-width="1" />
+  <text x="36" y="48" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">Estatísticas do perfil</text>
+  <text x="36" y="112" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#FFFFFF">32</text>
+  <text x="36" y="144" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#A1A1AA">Commits</text>
+  <text x="240" y="112" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#FFFFFF">17</text>
+  <text x="240" y="144" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#A1A1AA">Repositórios</text>
+  <text x="36" y="188" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#A1A1AA">Seguidores: 0 • Seguindo: 0 • Stars: 0</text>
 </svg>
