@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-label="Banner orbital Overframe — CIELLO VICTOR, Desenvolvedor Full Stack">
+  <title>OVERFRAME — CIELLO VICTOR — Desenvolvedor Full Stack</title>
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="41%" r="65%">
+      <stop offset="0%" stop-color="#0A0A0A" />
+      <stop offset="55%" stop-color="#050505" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+    <linearGradient id="silver" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#C0C0C0" />
+      <stop offset="100%" stop-color="#8A8A8A" />
+    </linearGradient>
+    <path id="orb-outer" d="M100,205 a500,140 0 1,0 1000,0 a500,140 0 1,0 -1000,0" fill="none" />
+    <path id="orb-middle" d="M200,205 a400,110 0 1,0 800,0 a400,110 0 1,0 -800,0" fill="none" />
+    <path id="orb-inner" d="M305,205 a295,82 0 1,0 590,0 a295,82 0 1,0 -590,0" fill="none" />
+  </defs>
+  <rect width="1200" height="500" fill="#000000" />
+  <rect width="1200" height="500" fill="url(#bgGlow)" />
+  <rect x="1" y="1" width="1198" height="498" fill="none" stroke="#2E2E2E" stroke-width="2" />
+  <g fill="#C0C0C0">
+    <circle cx="90" cy="90" r="2" opacity="0.6" />
+    <circle cx="1120" cy="80" r="2" opacity="0.5" />
+    <circle cx="1080" cy="430" r="2" opacity="0.45" />
+    <circle cx="120" cy="440" r="2" opacity="0.5" />
+    <circle cx="600" cy="30" r="1.5" opacity="0.4" />
+  </g>
+  <g fill="none" stroke-width="1.5">
+    <use href="#orb-outer" stroke="#2E2E2E" />
+    <use href="#orb-middle" stroke="#232323" />
+    <use href="#orb-inner" stroke="#FF0000" stroke-opacity="0.35" />
+  </g>
+  <g>
+    <animateMotion dur="72s" repeatCount="indefinite" rotate="0" begin="0s"><mpath href="#orb-outer" /></animateMotion>
+    <rect x="-66" y="-15" width="132" height="30" rx="15" fill="#0A0A0A" stroke="#C0C0C0" stroke-opacity="0.7" />
+    <circle cx="-50" cy="0" r="4" fill="#FF0000" />
+    <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E5E7EB">ciello-dev</text>
+  </g>
+  <g>
+    <animateMotion dur="72s" repeatCount="indefinite" rotate="0" begin="-24s"><mpath href="#orb-outer" /></animateMotion>
+    <rect x="-84" y="-15" width="168" height="30" rx="15" fill="#0A0A0A" stroke="#C0C0C0" stroke-opacity="0.7" />
+    <circle cx="-68" cy="0" r="4" fill="#FF0000" />
+    <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E5E7EB">plataforma-enem</text>
+  </g>
+  <g>
+    <animateMotion dur="72s" repeatCount="indefinite" rotate="0" begin="-48s"><mpath href="#orb-outer" /></animateMotion>
+    <rect x="-69" y="-15" width="138" height="30" rx="15" fill="#0A0A0A" stroke="#C0C0C0" stroke-opacity="0.7" />
+    <circle cx="-53" cy="0" r="4" fill="#FF0000" />
+    <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E5E7EB">silva-cilios</text>
+  </g>
+  <g>
+    <animateMotion dur="56s" repeatCount="indefinite" rotate="0" begin="0s"><mpath href="#orb-middle" /></animateMotion>
+    <rect x="-54" y="-15" width="108" height="30" rx="15" fill="#0A0A0A" stroke="#FF0000" stroke-opacity="0.8" />
+    <circle cx="-38" cy="0" r="4" fill="#FF0000" />
+    <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">Ducklab</text>
+  </g>
+  <g>
+    <animateMotion dur="56s" repeatCount="indefinite" rotate="0" begin="-28s"><mpath href="#orb-middle" /></animateMotion>
+    <rect x="-75" y="-15" width="150" height="30" rx="15" fill="#0A0A0A" stroke="#C0C0C0" stroke-opacity="0.7" />
+    <circle cx="-59" cy="0" r="4" fill="#FF0000" />
+    <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E5E7EB">portofitsertao</text>
+  </g>
+  <g>
+    <animateMotion dur="40s" repeatCount="indefinite" rotate="0" begin="0s"><mpath href="#orb-inner" /></animateMotion>
+    <rect x="-74" y="-15" width="148" height="30" rx="15" fill="#0A0A0A" stroke="#FF0000" stroke-opacity="0.8" />
+    <circle cx="-58" cy="0" r="4" fill="#FF0000" />
+    <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">ConverteAqui</text>
+  </g>
+  <g>
+    <animateMotion dur="40s" repeatCount="indefinite" rotate="0" begin="-20s"><mpath href="#orb-inner" /></animateMotion>
+    <rect x="-59" y="-15" width="118" height="30" rx="15" fill="#0A0A0A" stroke="#C0C0C0" stroke-opacity="0.7" />
+    <circle cx="-43" cy="0" r="4" fill="#FF0000" />
+    <text x="8" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E5E7EB">fila--med</text>
+  </g>
+  <text x="600" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" letter-spacing="6" fill="#FF0000">OVERFRAME — DESENVOLVEDOR FULL STACK</text>
+  <text x="600" y="224" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="bold" letter-spacing="4" fill="url(#silver)">CIELLO VICTOR</text>
+  <text x="600" y="372" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#E5E7EB">Desenvolvedor Full Stack — projetos reais, do front ao back,</text>
+  <text x="600" y="402" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#E5E7EB">feitos para funcionar e escalar.</text>
+  <text x="600" y="448" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2" fill="#C0C0C0">Next.js • React • TypeScript • Node.js • PostgreSQL • Prisma • Tailwind CSS</text>
+  <rect x="540" y="474" width="120" height="6" fill="#FF0000" />
+</svg>
