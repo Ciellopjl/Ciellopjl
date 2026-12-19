@@ -1,4 +1,4 @@
-![CIELLO VICTOR — Desenvolvedor Full Stack, Overframe](assets/generated/banner.svg)
+![CIELLO VICTOR — Desenvolvedor Full Stack, Overframe](assets/generated/orbit.svg)
 
 # CIELLO VICTOR
 
